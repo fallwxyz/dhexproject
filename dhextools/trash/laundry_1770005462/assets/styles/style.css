@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+* {
+    font-family: Google sans;
+}
+
+body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar {
+    width: 100%;
+    z-index: 100;
+}
+
+#logo {
+    width: 40px;
+    border-radius: 50%;
+}
+
+header {
+    max-width: 1000px;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .kiri p {
+    font-size: clamp(1.4rem, 2.5vw, 2rem);
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+header .kanan a {
+    font-weight: 500;
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: clamp(1rem, 2.5vw, 1.1rem);
+    cursor: pointer;
+    transition: .2s;
+}
+
+header .kanan a:hover {
+    background: black;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.sub-header {
+    max-width: 1000px;
+    width: 95%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    gap: 10px;
+}
+
+.sub-header .list {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 400px;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    transition: .2s;
+}
+
+.sub-header .list:hover {
+    background: black;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.sub-header .list .text {
+    font-size: clamp(1rem, 2.5vw, 1.1rem);
+    font-weight: 500;
+}
+
+.sub-header .list img {
+    width: 60px;
+}
+
+.main {
+    max-width: 1000px;
+    width: 95%;
+    margin-top: 20px;
+    max-height: 100vh;
+    overflow-y: auto;
+}
+.main .category{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.main .category p{
+    font-size: 17px;
+    font-weight: 500;
+}
+.main .category input{
+    max-width: 300px;
+    width: 100%;
+    min-width: 150px;
+    color: black;
+    text-align: center;
+    height: 30px;
+}
+
+footer{
+    margin-top: 20px;
+}
+
+
+
+@media screen and (max-width: 600px) {
+    .sub-header {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sub-header .list {
+        display: flex;
+        align-items: center;
+    }
+
+    .sub-header .list img {
+        width: 40px;
+    }
+}

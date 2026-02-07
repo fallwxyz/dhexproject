@@ -1,0 +1,37 @@
+RewriteEngine On
+
+# ==============================
+# BLOK AKSES LANGSUNG KE dhex.php
+# ==============================
+RewriteCond %{THE_REQUEST} \s/dhex\.php[\s?] [NC]
+RewriteRule ^dhex\.php$ - [F,L]
+
+# ==============================
+# TENTUKAN FRONT CONTROLLER
+# ==============================
+# Jika dhex.php ADA
+RewriteCond %{DOCUMENT_ROOT}/dhex.php -f
+RewriteRule ^$ dhex.php [L]
+
+# Jika dhex.php TIDAK ADA tapi index.php ADA
+RewriteCond %{DOCUMENT_ROOT}/dhex.php !-f
+RewriteCond %{DOCUMENT_ROOT}/index.php -f
+RewriteRule ^$ index.php [L]
+
+# ==============================
+# JANGAN REWRITE FILE / FOLDER ASLI
+# ==============================
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# ==============================
+# ROUTING URL
+# ==============================
+# Pakai dhex.php jika ada
+RewriteCond %{DOCUMENT_ROOT}/dhex.php -f
+RewriteRule ^(.*)$ dhex.php?page=$1 [L,QSA]
+
+# Fallback ke index.php jika dhex.php tidak ada
+RewriteCond %{DOCUMENT_ROOT}/dhex.php !-f
+RewriteCond %{DOCUMENT_ROOT}/index.php -f
+RewriteRule ^(.*)$ index.php?page=$1 [L,QSA]

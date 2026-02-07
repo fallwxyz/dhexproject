@@ -1,0 +1,7 @@
+# DO NOT EDIT system MANUALLY AFTER INSTALL
+app_url=http://localhost/apw/
+system=classic
+hostname=localhost
+username=root
+password=
+database=db_whs_temp

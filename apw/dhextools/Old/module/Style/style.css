@@ -1,0 +1,102 @@
+/* CSS Document */
+body{
+background-color:#C4C4C4;
+}
+#maincont{
+padding-left:40px;
+}
+#container{
+background-color:#FFFFFF;
+width:1000px;
+float:left;
+padding:10px;
+border:solid 1px #666666;
+border-bottom-right-radius: 10px;
+border-top-right-radius: 10px;
+border-bottom-left-radius:10px;
+border-top-left-radius:10px;
+}
+#header {
+width:1000px;
+height:32px;
+float:left;
+
+margin-bottom:15px;
+}
+#logopic{
+width:40px;
+height:32px;
+float:left;
+}
+#logodetail{
+padding-top:5px;
+width:800px;
+height:32px;
+float:left;
+}
+#main {
+width:1000px;
+float:left;
+}
+#menu {
+font-family:Arial, Helvetica, sans-serif;
+font-size:13px;
+border-radius:10px;
+padding:10px;
+margin-bottom:10px;
+width:100px;
+float:left;
+background: -o-linear-gradient(top, #CCCCCC, #F8F8F8);
+  background: -ms-linear-gradient(top, #CCCCCC, #F8F8F8);
+  background: -webkit-linear-gradient(top, #CCCCCC, #F8F8F8);
+  background: -moz-linear-gradient(top, #CCCCCC, #F8F8F8);
+  background: linear-gradient(to bottom, #CCCCCC, #F8F8F8);
+  border:solid 1px #CCCCCC;
+}
+#menu:hover {
+background: -o-linear-gradient(top, #333333, #F8F8F8);
+  background: -ms-linear-gradient(top, #333333, #F8F8F8);
+  background: -webkit-linear-gradient(top, #333333, #F8F8F8);
+  background: -moz-linear-gradient(top, #333333, #F8F8F8);
+  background: linear-gradient(to bottom, #333333, #F8F8F8);
+}
+#pic{
+width:100px;
+float:left;
+}
+#detmenu{
+width:100px;
+float:left;
+}
+#kiri {
+width:140px;
+float:left;
+border-right:#DADADA 1px solid;
+
+}
+#kanan {
+width:700px;
+float:left;
+margin-left:10px;
+}
+#footer {
+margin-top:20px;
+width:1000px;
+float:left;
+}
+#tabs {
+
+float:left;
+size:12px;
+font-size:13px;
+width:830px;
+}
+input:hover {
+box-shadow:0px 0px 10px #333333 ;
+}
+textarea:hover {
+box-shadow:0px 0px 10px #333333 ;
+}
+select:hover {
+box-shadow:0px 0px 10px #333333 ;
+}
